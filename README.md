@@ -1,5 +1,7 @@
 # Resolution of Lyapin's Notebook Problem 2.7 (E. S. Lyapin)
 
+[![Verify Lean 4](https://github.com/sntntHb/lyapin-problem-2-7-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/lyapin-problem-2-7-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264848.svg)](https://doi.org/10.5281/zenodo.25264848)
+
 [![unsolved-science PR #4913](https://img.shields.io/badge/unsolved--science-PR%20%234913-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4913)
 
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the complete resolution of **Problem 2.7** (posed by **E. S. Lyapin**) from *The Lyapin's Notebook: a collection of unsolved problems in Semigroup Theory* (`arXiv:2604.04763`, April 2026, Section 2; continuation of *The Sverdlovsk Notebook*, `MATH-10008`).
